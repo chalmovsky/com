@@ -1,0 +1,17 @@
+// Keeps the email addresses of people who want new posts by email. See src/index.ts.
+// Deploy:  npx wrangler@4 deploy --config letters/wrangler.jsonc
+// Read:    npx wrangler@4 d1 execute letters --remote --config letters/wrangler.jsonc --command "SELECT * FROM readers"
+{
+  "name": "letters",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "letters.chalmovsky.com", "custom_domain": true }],
+  "d1_databases": [
+    { "binding": "DB", "database_name": "letters", "database_id": "3e11c846-fab9-4e05-8caf-e20cd53a018f" }
+  ],
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "887321", "simple": { "limit": 5, "period": 60 } }],
+  // No request logs: the privacy page says only the address and the date are kept.
+  "observability": { "enabled": false }
+}

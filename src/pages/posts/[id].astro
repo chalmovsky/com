@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import Post from '../../layouts/Post.astro';
 import Bloatberg from '../../components/Bloatberg.astro';
+import Letters from '../../components/Letters.astro';
 import { getPosts, ymd } from '../../posts';
 
 export async function getStaticPaths() {
@@ -23,7 +24,9 @@ const { Content } = await render(post);
 
 </main>
 
+<Letters />
+
 <footer>
-<p><a href="/posts/">← Posts</a></p>
+<p><a href="/posts/">← Posts</a> · <a href="/privacy">Privacy</a></p>
 </footer>
 </Post>

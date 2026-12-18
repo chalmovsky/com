@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import PostList from "../components/PostList.astro";
+import Letters from "../components/Letters.astro";
 ---
 
 <Base
@@ -426,6 +427,7 @@ import PostList from "../components/PostList.astro";
         <p>
             <a href="posts/">All posts →</a>
         </p>
+        <Letters />
 
         <h2 id="projects">Projects</h2>
         <ul class="projects">
@@ -530,7 +532,8 @@ import PostList from "../components/PostList.astro";
 
     <footer>
         <p>
-            Contact: <span id="mail"></span> · <a href="feed.xml">RSS</a>
+            Contact: <span id="mail"></span> · <a href="feed.xml">RSS</a> ·
+            <a href="/privacy">Privacy</a>
         </p>
     </footer>
     </div>

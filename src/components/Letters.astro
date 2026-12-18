@@ -1,0 +1,39 @@
+---
+// One quiet line for people who want new posts by email. The address goes to the Worker in letters/.
+---
+<form class="letters" action="https://letters.chalmovsky.com/" method="post">
+  <label for="letters-email">New posts by email, if you like:</label>
+  <span>
+    <input id="letters-email" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com" />
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" hidden />
+    <button>Send</button>
+  </span>
+  <span class="letters-note" role="status"></span>
+</form>
+<style is:inline>
+  .letters { margin: 2.5em 0 0; font-size: .9em; }
+  .letters label { margin-right: .4em; opacity: .75; }
+  .letters > span { white-space: nowrap; }
+  .letters .letters-note { white-space: normal; }
+  .letters input { width: 13em; max-width: 60vw; padding: 0 0 .1em; font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid #8888; border-radius: 0; }
+  .letters input:focus { outline: 0; border-bottom-color: currentColor; }
+  .letters button { padding: 0 .3em; font: inherit; color: LinkText; background: none; border: 0; text-decoration: underline; cursor: pointer; }
+  .letters button:focus-visible { outline: 1px dashed; }
+  @media (prefers-color-scheme: dark) { .letters button { color: #9db8ff; } }
+  html.night .letters button { color: #8dffb0; }
+</style>
+<script is:inline>
+  document.querySelector(".letters").addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const form = event.target, note = form.querySelector(".letters-note"), button = form.querySelector("button");
+    button.disabled = true;
+    try {
+      const response = await fetch(form.action, { method: "POST", body: new URLSearchParams(new FormData(form)) });
+      note.textContent = await response.text();
+      if (response.ok) [...form.children].forEach((part) => part !== note && part.remove());
+    } catch {
+      note.textContent = "That didn't work. Please try again in a moment.";
+    }
+    button.disabled = false;
+  });
+</script>

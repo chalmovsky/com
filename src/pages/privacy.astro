@@ -1,0 +1,28 @@
+---
+import Post from '../layouts/Post.astro';
+---
+<Post title="Privacy · Chalmovský" description="What happens to your email address, in a few sentences." canonical="/privacy">
+<main>
+
+<h1>Privacy</h1>
+
+<p>If you leave me your email address, I use it for one thing: to tell you about new posts.
+I will never sell it, rent it, or give it to anybody to write to you.</p>
+
+<p>I keep the address and the date you left it, nothing else. They sit in a small database at Cloudflare, in the EU.</p>
+
+<p>If you change your mind, write to me and I'll delete it. No questions, no "we're sad to see you go."</p>
+
+<p>I count visits with Plausible, which I run myself. It uses no cookies and doesn't follow you around.</p>
+
+<p>That's all. Contact: <span id="mail"></span></p>
+
+</main>
+
+<footer>
+<p><a href="/">← home</a></p>
+</footer>
+<script is:inline>
+document.getElementById("mail").textContent = ["yes.upgrade887", "passinbox.com"].join("@");
+</script>
+</Post>
