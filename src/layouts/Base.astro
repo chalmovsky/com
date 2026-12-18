@@ -29,25 +29,6 @@ const { title, description, canonical } = Astro.props;
             title="Chalmovský"
             href="/feed.xml"
         />
-        <!-- Privacy-friendly analytics by Plausible -->
-        <script
-            is:inline
-            async
-            src="https://h.chalmovsky.com/js/pa-TMSyv1D0b2oIpsoIURJS_.js"
-        ></script>
-        <script is:inline>
-            ((window.plausible =
-                window.plausible ||
-                function () {
-                    (plausible.q = plausible.q || []).push(arguments);
-                }),
-                (plausible.init =
-                    plausible.init ||
-                    function (i) {
-                        plausible.o = i || {};
-                    }));
-            plausible.init();
-        </script>
         <style is:inline>
             html {
                 -webkit-text-size-adjust: 100%;

@@ -147,7 +147,7 @@ So they insist on it, and they'll get back to me about it.
 
 And from the [home page](https://contabo.com/en/): "Rapid Response: Immediate assistance is our standard for your concerns."
 
-## Where the fuck are my buckets?
+## Individual inquiries
 
 Everybody gets breached, and I can forgive that. In fact, I was ready to just wave my hand and move on, fortify the servers
 a bit more, rotate the keys. But I can't get over this much BULLSHIT that I'm PAYING for: being treated like an idiot,
@@ -159,8 +159,6 @@ I have four questions for you, Contabo:
 2. What was the additional access path, and how long was it open?
 3. Who killed my storage key, and why did nobody tell me?
 4. Where the fuck are my buckets?
-
-You kindly asked for my understanding, and you have it. I understand you completely. That's why I'm leaving.
 
 And to whoever broke in: you spent almost twenty hours inside Contabo's systems, so by now you probably know them better than Contabo does.
 Could you please tell me where my buckets are?

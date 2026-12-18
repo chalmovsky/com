@@ -1,0 +1,9 @@
+// Deploy:  npx wrangler@4 deploy --config www/wrangler.jsonc
+{
+  "name": "chalmovsky-www",
+  "main": "index.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "www.chalmovsky.com", "custom_domain": true }]
+}
