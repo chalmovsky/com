@@ -3,6 +3,11 @@ title: "Contabo got pwned. How bad is it? They'd like to know too"
 date: 2026-12-18
 ---
 
+Contabo is a small indie hosting company from Munich, with only [450,000 servers](https://contabo.com/en/about-us/)
+on four continents. In 2022, a majority of it was
+[bought by KKR](https://www.kkr.com/content/dam/kkr/country-sites/de/press-release/20220608-pressemitteilung-kkr-erwirbt-mehrheitsbeteiligung-am-globalen-cloud-infrastruktur-und-hosting-anbieter-contabo.pdf),
+a small indie private equity firm with only hundreds of billions of dollars. So let's not be too hard on them.
+
 This week I got an email from the Contabo Security & Incident Response Team. Two of my servers
 "belong to a group with an elevated risk profile." Somebody broke into Contabo in November, and about my servers they write:
 
@@ -88,11 +93,11 @@ Fun, eh?
 
 "Please retry or contact the support." Okay. Let's contact the support.
 
-The support is a chatbot. Its name is ContaBro. I'm not making this up. Somebody got paid for this, and then probably
+Nothing delights me more than having to talk to a chatbot before I can open a ticket, when I already know the bot will not help me. Its name is ContaBro. Let that sink in. Somebody got paid for this, and then probably
 presented it at some shitty all-hands: "We're thrilled to announce that ContaBro has reduced our average handling time by 80%!"
 
-After an awful back and forth, ContaBro shows me a form with checkboxes. I tick the services that are broken.
-One more checkbox says "I changed my mind, don't create a ticket." I leave that one empty. DUH!
+After an awful back and forth, ContaBro shows me a form with checkboxes and promises to create a ticket after that. I tick the services that are broken.
+There is one more checkbox, which says "I changed my mind, don't create a ticket." I leave that one empty. DUH!
 
 ContaBro: okay, I won't create a ticket.
 
@@ -124,7 +129,7 @@ A funny thing is that I very much like AI. I use it every day. Claude went throu
 in less time than it took ContaBro to not create a ticket. This technology is a miracle, and these idiots are giving it a bad name. Contabo is definitely not the only company guilty of this, but let's focus.
 
 I bet they use bots to talk to each other on the company chat too.
-ContaBro tells ContaBoss that everything is resolved, ContaBoss replies with a thumbs up and the world keeps turning.
+ContaBro tells ContaBoss that everything is resolved, ContaBoss replies with a thumbs up, and the world keeps turning.
 
 ## We are obsessed with security and other horseshit
 
