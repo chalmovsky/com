@@ -163,4 +163,4 @@ I have four questions for you, Contabo:
 And to whoever broke in: you spent almost twenty hours inside Contabo's systems, so by now you probably know them better than Contabo does.
 Could you please tell me where my buckets are?
 
-**Update, 19 December:** The buckets are back. I received no communication from Contabo, the buckets are just back.
+**Update, 19 December:** The buckets are back. I received no communication from Contabo, the buckets are just back. I still don't know if somebody was in my servers. Neither does Contabo.
