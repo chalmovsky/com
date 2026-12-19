@@ -1,0 +1,6 @@
+# Cloudflare: addresses where feed readers look for the feed
+/feed /feed.xml 301
+/feed/ /feed.xml 301
+/rss /feed.xml 301
+/rss/ /feed.xml 301
+/rss.xml /feed.xml 301
